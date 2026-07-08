@@ -1,0 +1,97 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4e54c8,#8f94fb);
+    min-height:100vh;
+    padding:40px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+}
+
+.header{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+}
+
+.header h1{
+    font-size:40px;
+}
+
+.todo-form{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    display:flex;
+    gap:10px;
+    margin-bottom:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.todo-form input{
+    flex:1;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.todo-form button{
+    background:#4e54c8;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.todo-list{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.todo-card{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.todo-card h3{
+    color:#333;
+}
+
+.todo-card p{
+    color:#666;
+    margin-top:8px;
+}
+
+.actions{
+    margin-top:15px;
+}
+
+.actions button{
+    margin-right:10px;
+    border:none;
+    padding:8px 15px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.complete{
+    background:green;
+    color:white;
+}
+
+.delete{
+    background:red;
+    color:white;
+}
